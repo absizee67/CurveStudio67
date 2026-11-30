@@ -14,11 +14,14 @@ public:
     void Remove(int index);
 
 private:
-    Camera3D cam_ = {{21, -17, 17}, {5, 5, 5}, {0, 0, 1}, 45, CAMERA_PERSPECTIVE};
-    RenderTexture2D view_ = {};
-    vector<Vector3> pos_;
-    int drag_ = -1;
+    // положение камеры
+    Camera3D cam = {{21, -17, 17}, {5, 5, 5}, {0, 0, 1}, 45, CAMERA_PERSPECTIVE};
+    //фигур
+    RenderTexture2D view = {};
+    vector<Vector3> pos;
+    int drag = -1;
 
+    
     void MoveCamera();
     void Grid();
     Vector3 Point(const Curve& curve, int i, Vector3 pos);
